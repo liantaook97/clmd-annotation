@@ -1,0 +1,11 @@
+.status p + p { margin-top: .35rem; }
+form > input, #queue {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  font: inherit;
+  margin-block: .3rem .8rem;
+  padding: .45rem .6rem;
+}
+#auth, #auth button, #editor .actions, #conflict, #forget { margin-top: .7rem; }
+#conflict p { margin-block: .5rem; white-space: pre-wrap; }
