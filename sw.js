@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const cachePrefix = "clmd-annotation:" + scope + ":";
-const cacheName = cachePrefix + "bbf970cd76f55e9ea917";
+const cacheName = cachePrefix + "1d2672f15c0a0ca27799";
 const assets = ["./", ...["index.html","icon-192.png","style.css"]].map((path) => new URL(path, scope).href);
 const assetUrls = new Set(assets);
 const startUrl = new URL("./", scope).href;
@@ -42,4 +42,8 @@ self.addEventListener("message", (event) => {
     const responses = await Promise.all(assets.map((url) => caches.match(url, { cacheName })));
     event.ports[0].postMessage(responses.every(Boolean));
   })());
+});
+
+self.addEventListener("install", (event) => {
+  event.waitUntil(self.skipWaiting());
 });
