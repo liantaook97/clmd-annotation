@@ -1,7 +1,7 @@
 const scope = self.registration.scope;
 const cachePrefix = "clmd-annotation:" + scope + ":";
-const cacheName = cachePrefix + "e60e66ee15e264fd14b2";
-const assets = ["./", ...["index.html","style.css","app.js","major-requirements.js","storage.js","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png","demo-task.json"]].map((path) => new URL(path, scope).href);
+const cacheName = cachePrefix + "cec62f052fcf9e9a628c";
+const assets = ["./", ...["index.html","icon-192.png","style.css"]].map((path) => new URL(path, scope).href);
 const assetUrls = new Set(assets);
 const startUrl = new URL("./", scope).href;
 

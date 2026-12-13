@@ -1,80 +1,22 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f4ee">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <title>CLMD Annotation</title>
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="apple-touch-icon" href="./icon-180.png">
-  <link rel="icon" href="./icon-192.png">
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173c35">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; object-src 'none'">
+<title>CLMD Annotation</title>
+<link rel="icon" href="./icon-192.png">
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <main>
-    <header class="masthead">
-      <p class="eyebrow">技术原型</p>
-      <h1>CLMD Annotation</h1>
-      <p class="task-name">招聘广告专业要求</p>
-    </header>
-
-    <section class="status" aria-label="应用状态">
-      <dl>
-        <div><dt>离线</dt><dd id="offline-status" role="status">正在检查</dd></div>
-        <div><dt>保存</dt><dd id="save-status" role="status">正在读取</dd></div>
-        <div><dt>备份</dt><dd id="backup-status" role="status">暂无任务</dd></div>
-      </dl>
-      <button id="retry-save" type="button" hidden>重试保存</button>
-    </section>
-
-    <section id="editor" class="panel" hidden aria-labelledby="ad-title">
-      <div class="ad-meta">
-        <p id="task-title"></p>
-        <p id="position"></p>
-      </div>
-      <h2 id="ad-title"></h2>
-      <p id="ad-id" class="ad-id"></p>
-      <p id="ad-text" class="ad-text"></p>
-
-      <fieldset id="answers" disabled>
-        <legend>测试分类</legend>
-        <div class="categories">
-          <label><input type="radio" name="category" value="A"> A</label>
-          <label><input type="radio" name="category" value="B"> B</label>
-          <label><input type="radio" name="category" value="C"> C</label>
-          <button id="clear-category" class="plain" type="button">清除</button>
-        </div>
-        <label for="note">测试文本</label>
-        <textarea id="note" rows="3" maxlength="2000"></textarea>
-      </fieldset>
-
-      <nav aria-label="切换广告">
-        <button id="previous" type="button" disabled>上一条</button>
-        <button id="next" type="button" disabled>下一条</button>
-      </nav>
-    </section>
-
-    <section class="panel files" aria-labelledby="files-title">
-      <h2 id="files-title">任务与备份</h2>
-      <p id="empty">导入虚构任务，或从完整备份继续。</p>
-      <fieldset id="file-actions" disabled aria-label="文件操作">
-        <div class="actions">
-          <button id="import-task" type="button">导入任务</button>
-          <button id="import-backup" type="button">恢复备份</button>
-          <button id="export-results" type="button" disabled>导出结果</button>
-          <button id="export-backup" type="button" disabled>导出完整备份</button>
-          <button id="share-backup" type="button" hidden>分享备份到文件</button>
-        </div>
-        <input id="task-file" type="file" accept=".json,application/json" hidden>
-        <input id="backup-file" type="file" accept=".json,application/json" hidden>
-      </fieldset>
-      <a href="./demo-task.json" download="clmd-demo-task.json">下载虚构任务 JSON</a>
-      <p id="message" role="status"></p>
-      <p class="file-note">备份含广告正文和答案。请确认 JSON 已存入「文件」或 Downloads，供恢复或迁移使用。</p>
-    </section>
-  </main>
+<main>
+<header class="masthead"><h1>CLMD Annotation</h1></header>
+<section class="panel">
+  <h2>Firebase 验收工作台</h2>
+  <p>验收环境只使用虚构招聘广告。请在 Firebase 工作台登录。</p>
+  <a href="https://clmd-annotation-qa.web.app/">打开验收工作台</a>
+</section>
+</main>
 </body>
 </html>
